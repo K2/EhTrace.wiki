@@ -3,6 +3,21 @@
 ## Wiki Info!
 
 
+## Upcoming stuff/Ideas?
+Some of these are already done but trying to figure out how to glue some areas together.  If you want to work on anything let me know and I can drop code into a different branch or something.
+
+* Code Coverage map it back to source and do colorized overlays with WPF code syntax highlighting window from https://github.com/icsharpcode/AvalonEdit
+* More performance graphs & related trace info
+
+### BlockFighters
+Each of these should generally detect/emulate/alter the status of the malicious (or just misguided :)  block.
+
+rflags - The register that informs some state
+Context - Changes here either in SetThreadContex and the VEH record in memory
+Callout - Protect changes that would alter our precedence for being called.
+AsyncStuff - Blah =)
+
+
 ### FAQ
 
 * What about Symbols?
