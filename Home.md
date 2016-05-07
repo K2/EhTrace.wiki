@@ -9,6 +9,7 @@ Some of these are already done but trying to figure out how to glue some areas t
 * Code Coverage map it back to source and do colorized overlays with WPF code syntax highlighting window from https://github.com/icsharpcode/AvalonEdit
 * More performance graphs & related trace info
 * Use https://github.com/mono/CppSharp to "reflect" the public symbols emitted from https://github.com/google/syzygy to enhance symbol output and overall code/state comprehension 
+* Demo of RoP compiler for blockfighters
 
 ### BlockFighters
 Each of these should generally detect/emulate/alter the status of the malicious (or just misguided :)  block.
